@@ -1,0 +1,39 @@
+{
+  "@renku_data_type": "renku.domain_model.project.Project",
+  "@renku_oid": "project",
+  "agent_version": "2.9.2",
+  "annotations": [],
+  "creator": {
+    "@renku_data_type": "renku.domain_model.provenance.agent.Person",
+    "@renku_data_value": {
+      "affiliation": null,
+      "alternate_name": null,
+      "email": "andrei.variu@epfl.ch",
+      "id": "mailto:andrei.variu@epfl.ch",
+      "name": "Andrei Variu"
+    }
+  },
+  "date_created": {
+    "@renku_data_type": "datetime.datetime",
+    "@renku_data_value": "2024-08-01T13:57:19.975511+00:00"
+  },
+  "description": "",
+  "id": "/projects/andrei.variu/create-datasets-for-llm",
+  "image": null,
+  "keywords": [],
+  "minimum_renku_version": "2.8.0",
+  "name": "Create datasets for LLM",
+  "template_metadata": {
+    "@renku_data_type": "renku.domain_model.project.ProjectTemplateMetadata",
+    "@renku_data_value": {
+      "immutable_template_files": [],
+      "metadata": "{\"__template_source__\": \"https://github.com/SwissDataScienceCenter/renku-project-template\", \"__template_ref__\": \"0.7.2\", \"__template_id__\": \"python-minimal\", \"__namespace__\": \"andrei.variu\", \"__repository__\": \"https://gitlab.renkulab.io\", \"__sanitized_project_name__\": \"create-datasets-for-llm\", \"__project_slug__\": \"andrei.variu/create-datasets-for-llm\", \"__project_description__\": \"\", \"__renku_version__\": \"2.9.2\", \"name\": \"Create datasets for LLM\", \"__name__\": \"Create datasets for LLM\", \"__template_version__\": \"ee4cf00c52c6cd45363a40b55540343e9ecf70af\", \"__automated_update__\": true}",
+      "ssh_supported": true,
+      "template_id": "python-minimal",
+      "template_ref": "0.7.2",
+      "template_source": "https://github.com/SwissDataScienceCenter/renku-project-template",
+      "template_version": "ee4cf00c52c6cd45363a40b55540343e9ecf70af"
+    }
+  },
+  "version": 10
+}
