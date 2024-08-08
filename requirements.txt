@@ -2,3 +2,5 @@ numpy
 pandas
 rdflib
 nltk
+spacy
+
